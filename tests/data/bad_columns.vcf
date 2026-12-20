@@ -1,0 +1,11 @@
+##fileformat=VCFv4.2
+##source=snps4asc synthetic test data
+##contig=<ID=chr1,length=1000>
+##contig=<ID=chr2,length=1000>
+##ALT=<ID=*,Description="Represents allele(s) other than observed.">
+##FILTER=<ID=PASS,Description="All filters passed">
+##FILTER=<ID=LowQual,Description="Low quality">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	S1	S2	S3	S4
+chr1	1	.	A	G	.	PASS	.	GT	0/0	1/1

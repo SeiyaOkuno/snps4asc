@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "snps4asc"
+version: 0.1.0
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/SeiyaOkuno/snps4asc"
+authors:
+  - family-names: "Okuno"
+    given-names: "Seiya"
+    orcid: "https://orcid.org/0000-0001-8923-7108"
+    affiliation: "Osaka Metropolitan University"
+abstract: >-
+  Converts a SNP VCF into a relaxed PHYLIP alignment ready for
+  maximum-likelihood phylogenetic inference with ascertainment bias
+  correction (RAxML-NG +ASC, IQ-TREE +ASC). Heterozygous genotypes are
+  coded as IUPAC ambiguity codes (default) or as missing (N), and every column that
+  RAxML-NG would treat as invariant is removed. The code was
+  written with Claude (Anthropic; model Claude Opus 5.5) and checked and
+  tested by the author(s).
+keywords:
+  - VCF
+  - PHYLIP
+  - SNP
+  - phylogenetics
+  - ascertainment bias correction
+  - RAxML-NG
+  - IQ-TREE

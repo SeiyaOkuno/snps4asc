@@ -1,0 +1,28 @@
+##fileformat=VCFv4.2
+##source=snps4asc synthetic test data
+##contig=<ID=chr1,length=1000>
+##contig=<ID=chr2,length=1000>
+##ALT=<ID=*,Description="Represents allele(s) other than observed.">
+##FILTER=<ID=PASS,Description="All filters passed">
+##FILTER=<ID=LowQual,Description="Low quality">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="Read depth">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	S1	S2	S3	S4
+chr1	101	hom_and_het	A	G	.	PASS	.	GT:DP	0/0:12	1/1:9	0/1:7	./.:0
+chr1	102	var_only_in_hets	C	T	.	PASS	.	GT	0/0	0/1	0/1	0/0
+chr1	103	indel	AT	A	.	PASS	.	GT	0/0	1/1	0/0	1/1
+chr1	104	multiallelic	G	A,T	.	PASS	.	GT	0/0	2/2	1|1	0/2
+chr1	105	lowqual	T	C	.	LowQual	.	GT	0/0	1/1	1/1	0/0
+chr1	106	star_allele	A	*	.	PASS	.	GT	0/0	1/1	0/0	0/0
+chr1	107	haploid_symbolic	A	G,<*>	.	PASS	.	GT	0	1	2	0/.
+chr1	108	no_GT	A	C	.	PASS	.	DP	3	3	3	3
+chr1	109	tetraploid_bad_index	a	g	.	PASS	.	GT	0/0/0/0	1/1/1/1	0/0/0/1	5/5/5/5
+chr2	201	AAR_invariant	A	G	.	PASS	.	GT	0/0	0/0	0/1	./.
+chr2	202	MR_invariant	A	C,G	.	PASS	.	GT	0/1	0/2	./.	./.
+chr2	203	AGR_variable	A	G	.	PASS	.	GT	0/0	1/1	0/1	./.
+chr2	204	RY_hets_only	A	G,C,T	.	PASS	.	GT	0/1	2/3	./.	./.
+chr2	205	AAY	A	C,T	.	PASS	.	GT	0/0	0/0	1/2	./.
+chr2	206	star_het	A	G	.	PASS	.	GT	0/*	0/1	1/1	0|0
+chr2	207	het_with_star	A	G,*	.	PASS	.	GT	0/2	1/1	0/0	0/1
+chr2	208	two_samples_only	C	G	.	PASS	.	GT	0/0	1/1	./.	./.
+chr2	209	all_missing	A	G	.	PASS	.	GT	./.	./.	./.	.|.
