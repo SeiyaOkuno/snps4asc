@@ -182,7 +182,7 @@ Please report problems through the issue tracker.
 
 If you use this script, please cite:
 
-> Seiya Okuno. (2026). snps4asc (version 0.1.0) [Computer software]. DOI:
+> Seiya Okuno. (2026). snps4asc (version 1.0.0) [Computer software]. DOI:
 
 <!-- Replace with your name, the year, and the Zenodo DOI of the release. -->
 
@@ -191,6 +191,10 @@ If you use this script, please cite:
 MIT License. See [LICENSE](LICENSE).
 
 ## Changelog
+
+### 1.0.0
+
+- First stable release. No changes to the output since 0.1.0.
 
 ### 0.1.0
 

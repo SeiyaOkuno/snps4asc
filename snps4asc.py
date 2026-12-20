@@ -33,7 +33,7 @@ import re
 import sys
 from collections import Counter
 
-__version__ = "0.1.0"
+__version__ = "1.0.0"
 
 # Bit masks: A=1, C=2, G=4, T=8. A character is the set of bases it allows.
 BASE_MASK = {"A": 1, "C": 2, "G": 4, "T": 8}
