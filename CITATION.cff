@@ -4,6 +4,7 @@ type: software
 title: "snps4asc"
 version: 1.0.0
 date-released: "2026-12-20"
+doi: 10.5281/zenodo.25445357
 license: MIT
 repository-code: "https://github.com/SeiyaOkuno/snps4asc"
 authors:

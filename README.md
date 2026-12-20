@@ -1,5 +1,7 @@
 # snps4asc
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25445357.svg)](https://doi.org/10.5281/zenodo.25445357)
+
 Convert a SNP VCF into a relaxed PHYLIP alignment that can go straight into
 maximum-likelihood tree inference with **ascertainment bias correction**
 (RAxML-NG `+ASC_LEWIS` / `+ASC_FELS` / `+ASC_STAM`, IQ-TREE `+ASC`).
@@ -182,7 +184,7 @@ Please report problems through the issue tracker.
 
 If you use this script, please cite:
 
-> Seiya Okuno. (2026). snps4asc (version 1.0.0) [Computer software]. DOI:
+> Seiya Okuno. (2026). snps4asc (version 1.0.0) [Computer software]. DOI: 10.5281/zenodo.25445357
 
 <!-- Replace with your name, the year, and the Zenodo DOI of the release. -->
 
